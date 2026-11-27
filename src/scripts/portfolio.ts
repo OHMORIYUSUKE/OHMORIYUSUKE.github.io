@@ -26,6 +26,7 @@ const identityToggle = document.querySelector<HTMLButtonElement>('.identity-togg
 const displayName = document.querySelector<HTMLElement>('[data-display-name]');
 const portraitSwitcher = document.querySelector<HTMLElement>('.portrait-switcher');
 const introCard = document.querySelector<HTMLElement>('.intro');
+const favicon = document.querySelector<HTMLLinkElement>('link[rel="icon"]');
 
 type Identity = 'alias' | 'legal';
 
@@ -34,6 +35,25 @@ const getIdentityFromQuery = (): Identity =>
 
 const applyIdentity = (identity: Identity) => {
   const revealed = identity === 'legal';
+  const name = revealed ? '大森 裕介 / Yusuke Ohmori' : 'うーたん';
+  const title = `${name} — Server-side Engineer`;
+  const description = `サーバーサイドエンジニア・${name}のポートフォリオ。技術、活動、コミュニティの記録。`;
+  document.title = title;
+  for (const selector of ['meta[property="og:title"]', 'meta[name="twitter:title"]']) {
+    document.querySelector(selector)?.setAttribute('content', title);
+  }
+  for (const selector of [
+    'meta[name="description"]',
+    'meta[property="og:description"]',
+    'meta[name="twitter:description"]'
+  ]) {
+    document.querySelector(selector)?.setAttribute('content', description);
+  }
+  document
+    .querySelector('meta[property="og:image:alt"]')
+    ?.setAttribute('content', `${name}のポートフォリオのプレビュー`);
+  if (favicon)
+    favicon.href = `${import.meta.env.BASE_URL}${revealed ? 'favicon-real.ico' : 'favicon.ico'}`;
   identityToggle?.classList.toggle('is-revealed', revealed);
   portraitSwitcher?.classList.toggle('is-revealed', revealed);
   introCard?.classList.toggle('is-legal', revealed);
@@ -42,7 +62,7 @@ const applyIdentity = (identity: Identity) => {
     'aria-label',
     revealed ? 'うーたんの表示へ戻す' : '本人写真と名前を表示する'
   );
-  if (displayName) displayName.textContent = revealed ? '大森 裕介 / Yusuke Ohmori' : 'うーたん';
+  if (displayName) displayName.textContent = name;
 };
 
 const syncIdentityQuery = (identity: Identity) => {
