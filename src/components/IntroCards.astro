@@ -19,9 +19,11 @@ import { links, location, socialLinks } from '../data/portfolio';
     <div class="intro-copy">
       <p class="eyebrow">Backend engineer</p>
       <h1>
-        <span class="greeting" data-greeting>こんにちは、</span><br /><span data-display-name
-          >うーたん</span
-        >です。
+        <span class="greeting" data-greeting>
+          こんにちは、
+        </span>
+        <br />
+        <span data-display-name>うーたん</span>です。
       </h1>
     </div>
     <button
@@ -30,65 +32,74 @@ import { links, location, socialLinks } from '../data/portfolio';
       aria-label="本人写真と名前を表示する"
       aria-pressed="false"
     >
-      <span class="swap-icon" aria-hidden="true">⇄</span>
+      <span class="swap-icon" aria-hidden="true">
+        ⇄
+      </span>
     </button>
   </article>
 
-  {
-    socialLinks.slice(0, 1).map((social) => (
-      <a
-        class={`card social ${social.cardClass}`}
-        data-card-label="Social"
-        href={social.url}
-        target="_blank"
-        rel="noreferrer"
-      >
-        <div class="social-icon">
-          {social.icon === 'x' ? '𝕏' : <img src="/github.svg" alt="" width="29" height="29" />}
-        </div>
-        <div>
-          <>
-            <strong>{social.name}</strong>
-            <span>{social.handle}</span>
-          </>
-        </div>
-        <span class="arrow">↗</span>
-      </a>
-    ))
-  }
+  {socialLinks.slice(0, 1).map((social) => (
+    <a
+      class={`card social ${social.cardClass}`}
+      data-card-label="Social"
+      href={social.url}
+      target="_blank"
+      rel="noreferrer"
+    >
+      <div class="social-icon">
+        {social.icon === 'x' ? '𝕏' : <img src="/github.svg" alt="" width="29" height="29" />}
+      </div>
+      <div>
+        <>
+          <strong>{social.name}</strong>
+          <span>{social.handle}</span>
+        </>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+  ))}
 
   <article class="card location" data-card-label="Location" aria-label={`${location.label}の地図`}>
     <div id="nerima-map" aria-label={`${location.label}周辺を表示する操作可能な地図`}></div>
-    <div class="cloud cloud-one"><i></i><i></i><i></i></div>
-    <div class="cloud cloud-two"><i></i><i></i><i></i></div>
-    <div class="plane" aria-hidden="true"><span>✈</span></div>
+    <div class="cloud cloud-one">
+      <i></i>
+      <i></i>
+      <i></i>
+    </div>
+    <div class="cloud cloud-two">
+      <i></i>
+      <i></i>
+      <i></i>
+    </div>
+    <div class="plane" aria-hidden="true">
+      <span>✈</span>
+    </div>
     <div class="location-copy">
-      <strong>{location.label}</strong><span>{location.coordinatesLabel}</span>
+      <strong>{location.label}</strong>
+      <span>{location.coordinatesLabel}</span>
     </div>
   </article>
 
-  {
-    socialLinks.slice(1).map((social) => (
-      <a
-        class={`card social ${social.cardClass}`}
-        data-card-label="Social"
-        href={social.url}
-        target="_blank"
-        rel="noreferrer"
-      >
-        <div class="social-icon">
-          {social.icon === 'x' ? '𝕏' : <img src="/github.svg" alt="" width="29" height="29" />}
-        </div>
-        <div>
-          <>
-            <strong>{social.name}</strong>
-            <span>{social.handle}</span>
-          </>
-        </div>
-        <span class="arrow">↗</span>
-      </a>
-    ))
-  }
+  {socialLinks.slice(1).map((social) => (
+    <a
+      class={`card social ${social.cardClass}`}
+      data-card-label="Social"
+      href={social.url}
+      target="_blank"
+      rel="noreferrer"
+    >
+      <div class="social-icon">
+        {social.icon === 'x' ? '𝕏' : <img src="/github.svg" alt="" width="29" height="29" />}
+      </div>
+      <div>
+        <>
+          <strong>{social.name}</strong>
+          <span>{social.handle}</span>
+        </>
+      </div>
+      <span class="arrow">↗</span>
+    </a>
+  ))}
 
   <a
     class="card social note-card"
@@ -97,8 +108,13 @@ import { links, location, socialLinks } from '../data/portfolio';
     target="_blank"
     rel="noreferrer"
   >
-    <div class="social-icon"><img src="/note.svg" alt="" width="29" height="29" /></div>
-    <div><strong>note</strong><span>技術と活動の記録</span></div>
+    <div class="social-icon">
+      <img src="/note.svg" alt="" width="29" height="29" />
+    </div>
+    <div>
+      <strong>note</strong>
+      <span>技術と活動の記録</span>
+    </div>
     <span class="arrow">↗</span>
   </a>
 </section>

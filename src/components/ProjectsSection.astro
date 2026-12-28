@@ -3,30 +3,31 @@ import { links, projects } from '../data/portfolio';
 ---
 
 <div class="chapter-heading" id="projects">
-  <span>Projects</span><h2>作ったもの。</h2><p>ツールとテンプレート</p>
+  <span>Projects</span>
+  <h2>作ったもの。</h2>
+  <p>ツールとテンプレート</p>
 </div>
 <section class="directory" aria-label="作ったもの">
   <article class="list-panel panel-wide" data-card-label="GitHub">
     <div class="panel-head">
       <h2 class="panel-title-with-icon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"
-          ><path d="M4 5h16v14H4zM4 9h16m-10 3-2 2 2 2m4-4 2 2-2 2"></path></svg
-        >公開プロジェクト
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 5h16v14H4zM4 9h16m-10 3-2 2 2 2m4-4 2 2-2 2"></path>
+        </svg>
+        公開プロジェクト
       </h2>
     </div>
     <div class="link-list book-list project-list">
-      {
-        projects.map((item) => (
-          <a href={item.url} target="_blank" rel="noreferrer">
-            <span>
-              <strong>{item.title}</strong>
-              <small>{item.description}</small>
-              <span class="project-repository">{new URL(item.url).pathname.slice(1)}</span>
-            </span>
-            <i aria-hidden="true">↗</i>
-          </a>
-        ))
-      }
+      {projects.map((item) => (
+        <a href={item.url} target="_blank" rel="noreferrer">
+          <span>
+            <strong>{item.title}</strong>
+            <small>{item.description}</small>
+            <span class="project-repository">{new URL(item.url).pathname.slice(1)}</span>
+          </span>
+          <i aria-hidden="true">↗</i>
+        </a>
+      ))}
       <div class="project-more">
         <strong>もっと見る</strong>
         <a href={`${links.github}?tab=repositories`} target="_blank" rel="noreferrer">

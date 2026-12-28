@@ -3,59 +3,57 @@ import { communities, conferenceWork } from '../data/portfolio';
 ---
 
 <div class="chapter-heading" id="community">
-  <span>Community &amp; events</span><h2>場をつくったこと。</h2><p>勉強会とカンファレンスの記録</p>
+  <span>Community &amp; events</span>
+  <h2>場をつくったこと。</h2>
+  <p>勉強会とカンファレンスの記録</p>
 </div>
 <section class="directory" aria-label="コミュニティと運営活動">
   <article class="list-panel green-panel" data-card-label="Community">
     <div class="panel-head">
       <h2 class="panel-title-with-icon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"
-          ><path
-            d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m20 0v-2a4 4 0 0 0-3-4m-4-12a4 4 0 0 1 0 8M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"
-          ></path></svg
-        >関わっている勉強会・コミュニティー
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m20 0v-2a4 4 0 0 0-3-4m-4-12a4 4 0 0 1 0 8M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"></path>
+        </svg>
+        関わっている勉強会・コミュニティー
       </h2>
     </div>
     <div class="link-list">
-      {
-        communities.map((item) => (
-          <a href={item.url} target="_blank" rel="noreferrer">
-            <>
-              <span>
-                <>
-                  <strong>{item.title}</strong>
-                  <small>{item.description}</small>
-                </>
-              </span>
-              <i>↗</i>
-            </>
-          </a>
-        ))
-      }
+      {communities.map((item) => (
+        <a href={item.url} target="_blank" rel="noreferrer">
+          <>
+            <span>
+              <>
+                <strong>{item.title}</strong>
+                <small>{item.description}</small>
+              </>
+            </span>
+            <i>↗</i>
+          </>
+        </a>
+      ))}
     </div>
   </article>
 
   <article class="list-panel conference-panel" data-card-label="Event">
     <div class="panel-head">
       <h2 class="panel-title-with-icon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"
-          ><path d="M3 5h18v16H3zM3 10h18M8 3v4m8-4v4m-8 8h2m4 0h2"></path></svg
-        >カンファレンス・運営活動
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 5h18v16H3zM3 10h18M8 3v4m8-4v4m-8 8h2m4 0h2"></path>
+        </svg>
+        カンファレンス・運営活動
       </h2>
     </div>
     <div class="link-list activity-list">
-      {
-        conferenceWork.map((item) => (
-          <div class="activity-item">
-            <span>
-              <>
-                <strong>{item.title}</strong>
-                <small>{item.role}</small>
-              </>
-            </span>
-          </div>
-        ))
-      }
+      {conferenceWork.map((item) => (
+        <div class="activity-item">
+          <span>
+            <>
+              <strong>{item.title}</strong>
+              <small>{item.role}</small>
+            </>
+          </span>
+        </div>
+      ))}
     </div>
   </article>
 </section>

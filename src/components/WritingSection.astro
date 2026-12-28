@@ -3,74 +3,75 @@ import { interviews, magazines, moreTalksLink, talks, techBooks } from '../data/
 ---
 
 <div class="chapter-heading" id="sharing">
-  <span>Writing &amp; speaking</span><h2>書いたこと、<br />話したこと。</h2><p>
-    登壇、寄稿、取材の記録
-  </p>
+  <span>Writing &amp; speaking</span>
+  <h2>
+    書いたこと、
+    <br />
+    話したこと。
+  </h2>
+  <p>登壇、寄稿、取材の記録</p>
 </div>
 <section class="directory" aria-label="活動と制作物">
   <article class="list-panel interviews-panel" data-card-label="Interview">
     <div class="panel-head">
       <h2 class="panel-title-with-icon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"
-          ><path d="M4 5h16v11H9l-5 4V5Zm4 4h8m-8 3h5"></path></svg
-        >インタビュー記事
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 5h16v11H9l-5 4V5Zm4 4h8m-8 3h5"></path>
+        </svg>
+        インタビュー記事
       </h2>
     </div>
     <div class="link-list">
-      {
-        interviews.map((item) => (
-          <a href={item.url} target="_blank" rel="noreferrer">
-            <>
-              <span>{item.title}</span>
-              <i>↗</i>
-            </>
-          </a>
-        ))
-      }
+      {interviews.map((item) => (
+        <a href={item.url} target="_blank" rel="noreferrer">
+          <>
+            <span>{item.title}</span>
+            <i>↗</i>
+          </>
+        </a>
+      ))}
     </div>
   </article>
 
   <article class="list-panel warm" data-card-label="Magazine">
     <div class="panel-head">
       <h2 class="panel-title-with-icon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"
-          ><path d="M5 3h14v18H5zM8 7h8m-8 4h8m-8 4h5"></path></svg
-        >コンピューター雑誌に寄稿
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 3h14v18H5zM8 7h8m-8 4h8m-8 4h5"></path>
+        </svg>
+        コンピューター雑誌に寄稿
       </h2>
     </div>
     <div class="link-list">
-      {
-        magazines.map((item) => (
-          <a href={item.url} target="_blank" rel="noreferrer">
-            <>
-              <span>{item.title}</span>
-              <i>↗</i>
-            </>
-          </a>
-        ))
-      }
+      {magazines.map((item) => (
+        <a href={item.url} target="_blank" rel="noreferrer">
+          <>
+            <span>{item.title}</span>
+            <i>↗</i>
+          </>
+        </a>
+      ))}
     </div>
   </article>
 
   <article class="list-panel panel-wide talks-panel" data-card-label="Talks">
     <div class="panel-head">
       <h2 class="panel-title-with-icon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"
-          ><path d="M2 3h20M4 3v12h16V3M12 15v6m-4 0 4-3 4 3M8 8h8m-8 3h5"></path></svg
-        >主な登壇資料
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 3h20M4 3v12h16V3M12 15v6m-4 0 4-3 4 3M8 8h8m-8 3h5"></path>
+        </svg>
+        主な登壇資料
       </h2>
     </div>
     <div class="link-list talks-list">
-      {
-        talks.map((item) => (
-          <a href={item.url} target="_blank" rel="noreferrer">
-            <>
-              <span>{item.title}</span>
-              <i>↗</i>
-            </>
-          </a>
-        ))
-      }
+      {talks.map((item) => (
+        <a href={item.url} target="_blank" rel="noreferrer">
+          <>
+            <span>{item.title}</span>
+            <i>↗</i>
+          </>
+        </a>
+      ))}
       <a href={moreTalksLink.url} target="_blank" rel="noreferrer">
         <span>{moreTalksLink.title}</span>
         <i>↗</i>
@@ -81,24 +82,21 @@ import { interviews, magazines, moreTalksLink, talks, techBooks } from '../data/
   <article class="list-panel panel-wide dark-panel" data-card-label="Books">
     <div class="panel-head">
       <h2 class="panel-title-with-icon">
-        <svg viewBox="0 0 24 24" aria-hidden="true"
-          ><path
-            d="M12 6v15M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3V4Z"
-          ></path></svg
-        >技術同人誌に寄稿
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 6v15M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3V4Z"></path>
+        </svg>
+        技術同人誌に寄稿
       </h2>
     </div>
     <div class="link-list book-list">
-      {
-        techBooks.map((item) => (
-          <a href={item.url} target="_blank" rel="noreferrer">
-            <>
-              <span>{item.title}</span>
-              <i>↗</i>
-            </>
-          </a>
-        ))
-      }
+      {techBooks.map((item) => (
+        <a href={item.url} target="_blank" rel="noreferrer">
+          <>
+            <span>{item.title}</span>
+            <i>↗</i>
+          </>
+        </a>
+      ))}
     </div>
   </article>
 </section>

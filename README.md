@@ -15,6 +15,8 @@ Astro でつくった、Bento スタイルの個人ポートフォリオです�
 
 ## Getting started
 
+Node.js 24 を使用します。
+
 ```sh
 npm install
 npm run dev
