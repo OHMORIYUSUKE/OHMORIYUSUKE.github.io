@@ -1,0 +1,51 @@
+---
+import { anime, spotifyPlaylist } from '../data/portfolio';
+---
+
+<div class="chapter-heading" id="favourites">
+  <span>Favourites</span><h2>好きなもの、<br />日々の楽しみ。</h2><p>アニメと音楽の記録</p>
+</div>
+<section class="directory" aria-label="好きなもの">
+  <article class="list-panel pink-panel" data-card-label="Favourites">
+    <div class="panel-head">
+      <h2 class="panel-title-with-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"
+          ><path d="M3 5h18v12H3zM8 21h8m-6-7 4-3-4-3v6Z"></path></svg
+        >
+        好きなアニメ
+      </h2>
+    </div>
+    <div class="link-list">
+      {
+        anime.map((item) => (
+          <a href={item.url} target="_blank" rel="noreferrer">
+            <>
+              <span>{item.title}</span>
+              <i>↗</i>
+            </>
+          </a>
+        ))
+      }
+    </div>
+  </article>
+
+  <article class="list-panel music-panel" data-card-label="Playlist">
+    <div class="panel-head">
+      <h2 class="panel-title-with-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"
+          ><path
+            d="M9 18V5l11-2v13M9 18a3 2 0 1 1-6 0 3 2 0 0 1 6 0Zm11-2a3 2 0 1 1-6 0 3 2 0 0 1 6 0Z"
+          ></path></svg
+        >
+        好きな音楽
+      </h2>
+    </div>
+    <div class="spotify-embed">
+      <iframe
+        src={spotifyPlaylist.src}
+        title={spotifyPlaylist.title}
+        loading="lazy"
+        allow={spotifyPlaylist.allow}></iframe>
+    </div>
+  </article>
+</section>

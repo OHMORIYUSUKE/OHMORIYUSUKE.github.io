@@ -1,27 +1,6 @@
 import L from 'leaflet';
 import { location } from '../data/portfolio';
 
-const themeButton = document.querySelector<HTMLButtonElement>('.theme-button');
-const themeColor = document.querySelector('meta[name="theme-color"]');
-
-const syncThemeColor = () => {
-  const color = document.documentElement.classList.contains('dark') ? '#1b1d26' : '#ffffff';
-  themeColor?.setAttribute('content', color);
-};
-
-const savedTheme = localStorage.getItem('theme');
-if (savedTheme === 'dark') document.documentElement.classList.add('dark');
-syncThemeColor();
-
-themeButton?.addEventListener('click', () => {
-  document.documentElement.classList.toggle('dark');
-  localStorage.setItem(
-    'theme',
-    document.documentElement.classList.contains('dark') ? 'dark' : 'light'
-  );
-  syncThemeColor();
-});
-
 const identityToggle = document.querySelector<HTMLButtonElement>('.identity-toggle');
 const displayName = document.querySelector<HTMLElement>('[data-display-name]');
 const portraitSwitcher = document.querySelector<HTMLElement>('.portrait-switcher');

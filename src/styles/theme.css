@@ -1,0 +1,118 @@
+:root {
+  --bg: #ffffff;
+  --card: #faf8f5;
+  --text: #1c1e27;
+  --muted: #5f626e;
+  --line: rgba(30, 32, 42, 0.12);
+}
+:root.dark {
+  --bg: #1b1d26;
+  --card: #282a34;
+  --text: #f2f0ee;
+  --muted: #adaeb8;
+  --line: rgba(255, 255, 255, 0.1);
+}
+:root.dark .intro {
+  background: #342a2b;
+}
+:root.dark .x-card {
+  background: #4a3547;
+  color: #f6eaf2;
+}
+:root.dark .x-card div span {
+  color: rgba(246, 234, 242, 0.68);
+}
+:root.dark .github {
+  background: #36422e;
+  color: #eff5e8;
+}
+:root.dark .github div span {
+  color: rgba(239, 245, 232, 0.68);
+}
+:root.dark .github .social-icon img,
+:root.dark .note-card .social-icon img {
+  filter: brightness(0) invert(1);
+}
+:root.dark .note-card {
+  background: #2f4058;
+  color: #edf3fc;
+}
+:root.dark .note-card div span {
+  color: rgba(237, 243, 252, 0.68);
+}
+:root.dark .location {
+  background: #29342e;
+  color: #edf3ee;
+}
+:root.dark .location .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) saturate(0.36) brightness(0.7) contrast(0.92);
+}
+:root.dark .location .leaflet-control-zoom a {
+  background: rgba(37, 48, 42, 0.92);
+  color: #edf3ee;
+}
+:root.dark .location .leaflet-control-attribution {
+  background: rgba(37, 48, 42, 0.78);
+  color: #c4d0c8;
+}
+:root.dark .location-copy {
+  background: rgba(37, 48, 42, 0.88);
+  color: #edf3ee;
+}
+:root.dark .location[data-card-label]::after {
+  background: rgba(37, 48, 42, 0.94);
+  color: #f5faf6;
+  opacity: 1;
+}
+:root.dark .profile-detail {
+  background: #302d3b;
+}
+:root.dark .skills-panel {
+  background: #29382d;
+}
+:root.dark .skill-row span {
+  background: rgba(255, 255, 255, 0.09);
+}
+:root.dark .list-panel {
+  background: #2c2b33;
+}
+:root.dark .talks-panel {
+  background: #34364c;
+}
+:root.dark .interviews-panel {
+  background: #49363e;
+}
+:root.dark .warm {
+  background: #463b2c;
+  color: #f7f0e7;
+}
+:root.dark .dark-panel {
+  background: #3a4966;
+  color: #fffdf8;
+}
+:root.dark .green-panel {
+  background: #39442d;
+  color: #f0f5e7;
+}
+:root.dark .pink-panel {
+  background: #493444;
+  color: #f9edf4;
+}
+:root.dark .music-panel {
+  background: #304138;
+  color: #edf5ef;
+}
+:root.dark .conference-panel {
+  background: #304158;
+  color: #edf3fc;
+}
+:root.dark .academic-panel {
+  background: #423d2e;
+  color: #f8f2e8;
+}
+:root.dark .all-links {
+  background: #302d2b;
+}
+:root.dark .spotify-embed {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.09);
+}

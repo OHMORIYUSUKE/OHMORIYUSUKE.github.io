@@ -144,39 +144,112 @@ export const techBooks: ExternalLink[] = [
   {
     title: 'エンジニアニメ Anthology Tech Book 3rd Season',
     url: 'https://techbookfest.org/product/eyQpgXTJXx0mvTLNudCy7T?productVariantID=7PAn6Y9YmHfrf6j3Nq3TMj'
+  },
+  {
+    title: 'エンジニアニメ Anthology Tech Book 4th Season',
+    url: 'https://techbookfest.org/product/xm2xcUMctK4StdL1atHQmp?productVariantID=h2F5X6FjEHMmwF5qeHeL9'
+  }
+];
+
+export const projects: (ExternalLink & { description: string })[] = [
+  {
+    title: 'local-imasparql',
+    description:
+      'アイドルマスターのデータをSPARQLで検索できるimasparqlを、Dockerでローカルに起動するための環境です。',
+    url: 'https://github.com/OHMORIYUSUKE/local-imasparql'
+  },
+  {
+    title: 'blender-rendering',
+    description: '少ない設定でBlenderのレンダリングをGitHub Actions上で実行するツールです。',
+    url: 'https://github.com/OHMORIYUSUKE/blender-rendering'
+  },
+  {
+    title: 'play-langs',
+    description:
+      'ブラウザでコードを書いて実行結果を確認できるプレイグラウンド。公開サイトではPythonを実行できます。',
+    url: 'https://github.com/OHMORIYUSUKE/play-langs'
+  },
+  {
+    title: 'grech',
+    description: 'Pythonで作ったコマンドラインのテストツールです。',
+    url: 'https://github.com/OHMORIYUSUKE/grech'
+  },
+  {
+    title: 'anime-info-gif',
+    description:
+      'その日に放送・配信が始まるアニメの情報を、コミュニティのGitHubプロフィールで見られるようにするGIF生成ツールです。',
+    url: 'https://github.com/engineers-anime/anime-info-gif'
+  },
+  {
+    title: 'エンドロール自動生成ツール',
+    description:
+      'イベントの写真と参加者CSVから、映画のエンドロール風の動画をRemotionで自動生成。写真を撮影順に並べ、BGMの長さに合わせて動画の尺を調整します。',
+    url: 'https://github.com/OHMORIYUSUKE/movie-end-credits'
+  },
+  {
+    title: 'Google スライドのページ送り同期ツール',
+    description:
+      '都電でLTをするために作ったツール。DenoとWebSocketを使い、発表者のページ送りを複数の端末に同期します。',
+    url: 'https://github.com/OHMORIYUSUKE/deno-websocket-app'
+  },
+  {
+    title: 'エンジニアニメ技術同人誌 制作テンプレート',
+    description:
+      'エンジニアニメ Anthology Tech Bookの制作に使うVivliostyleテンプレート。書籍情報を目次や奥付に反映し、Markdown原稿から電子版と印刷入稿用のPDFを生成できます。',
+    url: 'https://github.com/engineers-anime/anthology-tech-book-template'
+  },
+  {
+    title: '勉強会オープニングスライド',
+    description:
+      'イベント情報をJSONで管理し、タイムテーブルや告知をSlidevのオープニング資料に反映するツールです。',
+    url: 'https://github.com/engineers-anime/meetup-opening-slidev'
   }
 ];
 
 export const talks: ExternalLink[] = [
   {
+    title: '英語がほとんど話せない僕が、台湾のカンファレンスで会話できた理由',
+    url: 'https://speakerdeck.com/ohmori_yusuke/eigo-ga-hotondo-hanasenai-boku-ga-taiwan-no-kanfarensu-de-kaiwa-dekita-riyuu'
+  },
+  {
+    title: '勉強会の懇親会が苦手な人も楽しめる場をつくりたい',
+    url: 'https://speakerdeck.com/ohmori_yusuke/benkyoukai-no-konshinkai-ga-nigatena-hito-mo-tanoshimeru-ba-o-tsukuritai'
+  },
+  {
+    title: 'エンジニアとQAエンジニアを繋いでくれた振る舞い駆動開発(Behaviour-Driven Development)',
+    url: 'https://speakerdeck.com/ohmori_yusuke/enjinia-to-qa-enjinia-o-tsunai-de-kureta-furumai-kudou-kaihatsu-behaviour-driven-development'
+  },
+  {
     title: 'Designing a Cross-Disciplinary Engineering Community Through Anime',
     url: 'https://speakerdeck.com/ohmori_yusuke/designing-a-cross-disciplinary-engineering-community-through-anime'
   },
   {
-    title: '未来を拓く若手エンジニアの興味関心と目指すキャリア',
-    url: 'https://speakerdeck.com/ohmori_yusuke/wei-lai-wotuo-kuruo-shou-ensinianoxing-wei-guan-xin-tomu-zhi-sukiyaria'
+    title: 'MDN Web Docs に日本語翻訳でコントリビュート',
+    url: 'https://speakerdeck.com/ohmori_yusuke/mdn-web-docs-niri-ben-yu-fan-yi-tekontorihiyuto'
   },
   {
-    title:
-      'Laravel を学ぶ前に書いていた require と Laravel 使い始めてから躓いた use 宣言と namespace',
-    url: 'https://speakerdeck.com/ohmori_yusuke/laravel-woxue-buqian-nishu-iteita-require-to-laravel-shi-ishi-metekarazhi-ita-use-xuan-yan-to-namespace'
+    title: '仕様がそのままテストになる！Javaで始める振る舞い駆動開発',
+    url: 'https://speakerdeck.com/ohmori_yusuke/shi-yang-gasonomamatesutoninaru-javadeshi-meruzhen-ruwu-iqu-dong-kai-fa'
   },
   {
-    title:
-      '学生の時に開催したPerl入学式をきっかけに、勉強会を主催や仲間と参加して職能間の境界を越えていく',
-    url: 'https://speakerdeck.com/ohmori_yusuke/xue-sheng-noshi-nikai-cui-sitaperlru-xue-shi-wokitukakenienziniagazu-zhi-nixun-ran-mutamenimian-qiang-hui-wozhu-cui-yazhong-jian-tocan-jia-sitezhi-neng-jian-nojing-jie-woyue-eteiku'
+    title: '勉強会から始まった僕のDevRel〜新卒エンジニアがつないだ2年間の軌跡〜',
+    url: 'https://speakerdeck.com/ohmori_yusuke/mian-qiang-hui-karashi-matutapu-nodevrel-xin-zu-ensiniakatunaita2nian-jian-nogui-ji'
   },
   {
-    title: 'OpenAPIにも静的解析とフォーマッターを導入して快適にスキーマ定義する',
-    url: 'https://speakerdeck.com/ohmori_yusuke/openapinimojing-de-jie-xi-tohuomatutawodao-ru-sitekuai-shi-nisukimading-yi-suru'
+    title: 'WebエンジニアがSwiftをブラウザで動かすプレイグラウンドを作ってみた',
+    url: 'https://speakerdeck.com/ohmori_yusuke/webenziniagaswiftwoburauzadedong-kasupureiguraundowozuo-tutemita'
   },
   {
-    title: 'プログラミング＆実行できるWEBアプリを手作り',
-    url: 'https://speakerdeck.com/ohmori_yusuke/hurokuraminku-and-shi-xing-tekiruwebahuriwoshou-zuo-ri'
+    title: 'アニメがエンジニアをつなぐ！「エンジニアニメ」勉強会が巻き起こすCo-Creationの波',
+    url: 'https://speakerdeck.com/ohmori_yusuke/animegaenziniawotunagu-enzinianime-mian-qiang-hui-gajuan-kiqi-kosuco-creationnobo'
   },
   {
-    title: '新卒エンジニアが組織に馴染むために勉強会を主催してチームの壁を越える',
-    url: 'https://speakerdeck.com/ohmori_yusuke/xin-zu-ensiniagazu-zhi-nixun-ran-mutamenimian-qiang-hui-wozhu-cui-sitetimunobi-woyue-eru-592b2796-35ff-49f4-888b-7756404834a9'
+    title: '組織が大きく変わろうとするとき、自分はどうありたいかを考えている',
+    url: 'https://speakerdeck.com/ohmori_yusuke/zu-zhi-gada-kikubian-waroutosurutoki-zi-fen-hadouaritaikawokao-eteiru'
+  },
+  {
+    title: 'PHPで始める振る舞い駆動開発（Behaviour-Driven Development）',
+    url: 'https://speakerdeck.com/ohmori_yusuke/phpteshi-meruzhen-ruwu-iqu-dong-kai-fa-behaviour-driven-development'
   },
   {
     title:
@@ -188,41 +261,43 @@ export const talks: ExternalLink[] = [
     url: 'https://speakerdeck.com/ohmori_yusuke/1ren-150miao-2ren-de5fen-lt'
   },
   {
+    title:
+      '学生の時に開催したPerl入学式をきっかけに、勉強会を主催や仲間と参加して職能間の境界を越えていく',
+    url: 'https://speakerdeck.com/ohmori_yusuke/xue-sheng-noshi-nikai-cui-sitaperlru-xue-shi-wokitukakenienziniagazu-zhi-nixun-ran-mutamenimian-qiang-hui-wozhu-cui-yazhong-jian-tocan-jia-sitezhi-neng-jian-nojing-jie-woyue-eteiku'
+  },
+  {
+    title: 'OpenAPIにも静的解析とフォーマッターを導入して快適にスキーマ定義する',
+    url: 'https://speakerdeck.com/ohmori_yusuke/openapinimojing-de-jie-xi-tohuomatutawodao-ru-sitekuai-shi-nisukimading-yi-suru'
+  },
+  {
+    title: '新卒エンジニアが組織に馴染むために勉強会を主催してチームの壁を越える',
+    url: 'https://speakerdeck.com/ohmori_yusuke/xin-zu-ensiniagazu-zhi-nixun-ran-mutamenimian-qiang-hui-wozhu-cui-sitetimunobi-woyue-eru-592b2796-35ff-49f4-888b-7756404834a9'
+  },
+  {
     title: 'エンジニアが組織に馴染むために勉強会を主催してチームの壁を越える',
     url: 'https://speakerdeck.com/ohmori_yusuke/xin-zu-ensiniakazu-zhi-nixun-ran-mutamenimian-qiang-hui-wozhu-cui-sitetimunobi-woyue-eru'
   },
   {
-    title: 'PHPで始める振る舞い駆動開発（Behaviour-Driven Development）',
-    url: 'https://speakerdeck.com/ohmori_yusuke/phpteshi-meruzhen-ruwu-iqu-dong-kai-fa-behaviour-driven-development'
+    title: 'プログラミング＆実行できるWEBアプリを手作り',
+    url: 'https://speakerdeck.com/ohmori_yusuke/hurokuraminku-and-shi-xing-tekiruwebahuriwoshou-zuo-ri'
   },
   {
-    title: '組織が大きく変わろうとするとき、自分はどうありたいかを考えている',
-    url: 'https://speakerdeck.com/ohmori_yusuke/zu-zhi-gada-kikubian-waroutosurutoki-zi-fen-hadouaritaikawokao-eteiru'
+    title: '未来を拓く若手エンジニアの興味関心と目指すキャリア',
+    url: 'https://speakerdeck.com/ohmori_yusuke/wei-lai-wotuo-kuruo-shou-ensinianoxing-wei-guan-xin-tomu-zhi-sukiyaria'
   },
   {
-    title: 'アニメがエンジニアをつなぐ！「エンジニアニメ」勉強会が巻き起こすCo-Creationの波',
-    url: 'https://speakerdeck.com/ohmori_yusuke/animegaenziniawotunagu-enzinianime-mian-qiang-hui-gajuan-kiqi-kosuco-creationnobo'
+    title:
+      'Laravel を学ぶ前に書いていた require と Laravel 使い始めてから躓いた use 宣言と namespace',
+    url: 'https://speakerdeck.com/ohmori_yusuke/laravel-woxue-buqian-nishu-iteita-require-to-laravel-shi-ishi-metekarazhi-ita-use-xuan-yan-to-namespace'
   },
   {
-    title: 'WebエンジニアがSwiftをブラウザで動かすプレイグラウンドを作ってみた',
-    url: 'https://speakerdeck.com/ohmori_yusuke/webenziniagaswiftwoburauzadedong-kasupureiguraundowozuo-tutemita'
-  },
-  {
-    title: '勉強会から始まった僕のDevRel〜新卒エンジニアがつないだ2年間の軌跡〜',
-    url: 'https://speakerdeck.com/ohmori_yusuke/mian-qiang-hui-karashi-matutapu-nodevrel-xin-zu-ensiniakatunaita2nian-jian-nogui-ji'
-  },
-  {
-    title: '仕様がそのままテストになる！Javaで始める振る舞い駆動開発',
-    url: 'https://speakerdeck.com/ohmori_yusuke/shi-yang-gasonomamatesutoninaru-javadeshi-meruzhen-ruwu-iqu-dong-kai-fa'
-  },
-  {
-    title: 'MDN Web Docs に日本語翻訳でコントリビュート',
-    url: 'https://speakerdeck.com/ohmori_yusuke/mdn-web-docs-niri-ben-yu-fan-yi-tekontorihiyuto'
+    title: '新卒研修で取り組んだスクラム開発で苦戦したところと学んだこと',
+    url: 'https://speakerdeck.com/ohmori_yusuke/xin-zu-yan-xiu-tequ-rizu-ntasukuramukai-fa-teku-zhan-sitatokorotoxue-ntakoto'
   }
 ];
 
 export const moreTalksLink: ExternalLink = {
-  title: 'その他の登壇資料',
+  title: 'もっと見る',
   url: links.speakerdeck
 };
 

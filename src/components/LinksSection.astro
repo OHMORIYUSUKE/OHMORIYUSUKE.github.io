@@ -1,0 +1,19 @@
+---
+import { footerLinks } from '../data/portfolio';
+---
+
+<div class="chapter-heading" id="links">
+  <span>Links</span><h2>いろいろなリンク。</h2><p>プロフィールと活動のリンク</p>
+</div>
+<section class="all-links" aria-label="すべてのプロフィールリンク">
+  <span>Elsewhere</span>
+  <div>
+    {
+      footerLinks.map((link) => (
+        <a href={link.url} target="_blank" rel="noreferrer">
+          {link.title}
+        </a>
+      ))
+    }
+  </div>
+</section>
