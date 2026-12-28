@@ -57,7 +57,9 @@ export const profile: Profile = {
     { title: '#funwari_study_lt', url: 'https://wakate-funwari-study.connpass.com/' },
     { title: '#栃木ゆる勉強会', url: 'https://tochigi-study.connpass.com/' },
     { title: '#技書博', url: 'https://gishohaku.connpass.com/' },
-    { title: '#yumemi_grow', url: 'https://yumemi.connpass.com/' }
+    { title: '#yumemi_grow', url: 'https://yumemi.connpass.com/' },
+    { title: '#練馬any', url: 'https://narima-waiwai.connpass.com/' },
+    { title: '#TechGYOZA', url: 'https://techgyoza.connpass.com/' }
   ]
 };
 
@@ -309,6 +311,8 @@ export const communities: Community[] = [
     url: 'https://wakate-funwari-study.connpass.com/'
   },
   { title: 'YUMEMI.grow', description: '企画・運営', url: 'https://yumemi.connpass.com/' },
+  { title: '練馬.any', description: '運営', url: 'https://narima-waiwai.connpass.com/' },
+  { title: 'TechGYOZA', description: '運営', url: 'https://techgyoza.connpass.com/' },
   {
     title: '技術書同人誌博覧会',
     description: 'コアスタッフ',
@@ -332,6 +336,8 @@ export const skills: SkillGroup[] = [
 ];
 
 export const conferenceWork: ConferenceWork[] = [
+  { title: 'BuriKaigi 2026', role: '登壇・当日スタッフ' },
+  { title: 'PHPカンファレンス新潟2025', role: '登壇・当日スタッフ' },
   { title: 'PHPカンファレンス関西2024', role: '制作物の手配・会場設営・当日運営' },
   { title: 'PHPカンファレンス北海道2024', role: 'ノベルティ制作・当日運営' },
   { title: 'フロントエンドカンファレンス北海道2024', role: '広報・ノベルティ手配・当日運営' },
